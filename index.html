@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>References</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0f0f1e;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #ffffff;
+            line-height: 1.8;
+            min-height: 100vh;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 40px;
+            position: relative;
+        }
+
+        .accent-line {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 4px;
+            height: 100px;
+            background: #1dd9bf;
+        }
+
+        h1 {
+            font-size: 56px;
+            font-weight: 300;
+            margin-bottom: 20px;
+            color: #ffffff;
+            letter-spacing: -1px;
+        }
+
+        .last-updated {
+            color: #999999;
+            font-size: 14px;
+            margin-bottom: 50px;
+            font-weight: 400;
+        }
+
+        .references-section {
+            margin-top: 40px;
+        }
+
+        .reference-item {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 3px solid #1dd9bf;
+            padding: 24px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .reference-item:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-left-color: #1dd9bf;
+            transform: translateX(4px);
+        }
+
+        .ref-number {
+            display: inline-block;
+            background: #1dd9bf;
+            color: #0f0f1e;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 32px;
+            font-weight: 600;
+            font-size: 14px;
+            margin-right: 12px;
+            margin-bottom: 12px;
+        }
+
+        .ref-content {
+            color: #e0e0e0;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .ref-content a {
+            color: #1dd9bf;
+            text-decoration: none;
+            transition: color 0.2s;
+            word-break: break-all;
+        }
+
+        .ref-content a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .section-title {
+            font-size: 24px;
+            font-weight: 400;
+            color: #ffffff;
+            margin: 50px 0 30px 0;
+            padding-bottom: 12px;
+            border-bottom: 2px solid rgba(29, 217, 191, 0.3);
+        }
+
+        .footer {
+            margin-top: 80px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(29, 217, 191, 0.2);
+            text-align: center;
+            color: #666666;
+            font-size: 13px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 24px;
+            }
+
+            h1 {
+                font-size: 40px;
+            }
+
+            .reference-item {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="accent-line"></div>
+    <div class="container">
+        <h1>References</h1>
+        <p class="last-updated">Last Updated: Apr 15, 2026</p>
+
+        <div class="references-section">
+            <h2 class="section-title">Government & Environmental Sources</h2>
+
+            <div class="reference-item">
+                <span class="ref-number">1</span>
+                <div class="ref-content">
+                    U.S. Environmental Protection Agency, "Greenhouse Gas Emissions from a Typical Passenger Vehicle," EPA-420-F-14-040a, 2014.
+                </div>
+            </div>
+
+            <div class="reference-item">
+                <span class="ref-number">2</span>
+                <div class="ref-content">
+                    U.S. Department of Energy, "Transportation Energy Data Book," Oak Ridge National Laboratory. <a href="https://tedb.ornl.gov/" target="_blank">https://tedb.ornl.gov/</a>
+                </div>
+            </div>
+
+            <div class="reference-item">
+                <span class="ref-number">3</span>
+                <div class="ref-content">
+                    Natural Resources Canada, "Idling Reduction for Light-Duty Vehicles," NRCan, 2020. <a href="https://www.nrcan.gc.ca" target="_blank">https://www.nrcan.gc.ca</a>
+                </div>
+            </div>
+
+            <h2 class="section-title">Thermal Engineering & HVAC</h2>
+
+            <div class="reference-item">
+                <span class="ref-number">4</span>
+                <div class="ref-content">
+                    F. P. Incropera, D. P. DeWitt, T. L. Bergman, and A. S. Lavine, Fundamentals of Heat and Mass Transfer, 7th ed., Wiley, 2011.
+                </div>
+            </div>
+
+            <div class="reference-item">
+                <span class="ref-number">5</span>
+                <div class="ref-content">
+                    ASHRAE, Handbook—HVAC Applications, American Society of Heating, Refrigerating and Air-Conditioning Engineers.
+                </div>
+            </div>
+
+            <h2 class="section-title">Advanced Materials & Applied Research</h2>
+
+            <div class="reference-item">
+                <span class="ref-number">6</span>
+                <div class="ref-content">
+                    S. Wang, S. Chang, H. Qi, and H. Zhao, "Experimental study of icing and deicing situations of different wettability surfaces composite electric heating," Applied Thermal Engineering, vol. 238, 2023.
+                </div>
+            </div>
+
+            <div class="reference-item">
+                <span class="ref-number">7</span>
+                <div class="ref-content">
+                    J. Huang, Z. Peng, B. Zhang, Y. Yao, and S. Chen, "A flexible and high-efficient anti-icing/deicing coating based on carbon nanomaterials," ACS Applied Materials & Interfaces, vol. 16, no. 33, 2024.
+                </div>
+            </div>
+
+            <h2 class="section-title">Standards & Professional Ethics</h2>
+
+            <div class="reference-item">
+                <span class="ref-number">8</span>
+                <div class="ref-content">
+                    ISO, "ISO 26262: Road Vehicles Functional Safety," 2nd ed., 2018.
+                </div>
+            </div>
+
+            <div class="reference-item">
+                <span class="ref-number">9</span>
+                <div class="ref-content">
+                    National Society of Professional Engineers, "NSPE Code of Ethics for Engineers," 2023.
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Professional reference collection • All sources verified and current</p>
+        </div>
+    </div>
+</body>
+</html>
